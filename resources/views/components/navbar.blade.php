@@ -32,6 +32,14 @@
                 href="/classrooms"
                 :active="request()->is('classrooms')">Classrooms
               </x-nav-link>
+              <x-nav-link 
+                href="/teachers"
+                :active="request()->is('teachers')">Teachers
+              </x-nav-link>
+              <x-nav-link 
+                href="/menusubjects"
+                :active="request()->is('menusubjects')">Mata Pelajaran
+              </x-nav-link>
               
               <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
               
@@ -104,6 +112,14 @@
         <x-nav-link-mobile 
           href="/classrooms"
           :active="request()->is('classrooms')">Classrooms
+        </x-nav-link-mobile>    
+        <x-nav-link-mobile 
+          href="/teachers"
+          :active="request()->is('teachers')">Teachers
+        </x-nav-link-mobile>    
+        <x-nav-link-mobile 
+          href="/menusubjects"
+          :active="request()->is('menusubjects')">Mata Pelajaran
         </x-nav-link-mobile>    
 
         <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->

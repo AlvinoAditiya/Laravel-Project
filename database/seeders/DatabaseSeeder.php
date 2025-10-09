@@ -8,6 +8,8 @@ use Illuminate\Database\Seeder;
 use App\Models\Student;
 use App\Models\Guardian;
 use App\Models\Classroom;
+use App\Models\Teacher;
+use App\Models\MenuSubject;
 
 class DatabaseSeeder extends Seeder
 {
@@ -23,6 +25,11 @@ class DatabaseSeeder extends Seeder
         Classroom::factory(4) // buat 4 classroom
         ->hasStudents(5) //setiap classroom punya 5 student
         ->create(); 
+
+        MenuSubject::factory(5) //buat 5 subject
+        ->hasTeachers(1) //setiap subject punya 3 teacher
+        ->create();
+
 
         User::factory()->create([
             'name' => 'Test User',

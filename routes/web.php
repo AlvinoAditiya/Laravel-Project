@@ -7,6 +7,8 @@ use App\Http\Controllers\KontakController;
 use App\Http\Controllers\StudentsController;
 use App\Http\Controllers\GuardiansController;
 use App\Http\Controllers\ClassroomController;
+use App\Http\Controllers\TeacherController;
+use App\Http\Controllers\MenuSubjectController;
 
 
 // Route::get('/', [ProfilController::class, 'index']);
@@ -16,6 +18,8 @@ Route::get('/kontak', [KontakController::class, 'index']);
 Route::get('/students', [StudentsController::class, 'index']);
 Route::get('/guardians', [GuardiansController::class, 'index']);
 Route::get('/classrooms', [ClassroomController::class, 'index']);
+Route::get('/teachers', [TeacherController::class, 'index']);
+Route::get('/menusubjects', [MenuSubjectController::class, 'index']);
 
 
 
